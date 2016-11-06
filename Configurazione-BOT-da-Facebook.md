@@ -22,10 +22,10 @@ Se è tutto corretto compare la spunta verde
 
 https://raw.githubusercontent.com/ipersoft/messenger_bot/master/webhook_OK.PNG
 
-L'ultima cosa che manca è il token per gestire la vostra pagina
+L'ultima cosa che manca è recuperare il token per gestire la vostra pagina da conservare per il prossimo step.
 
 ![](https://raw.githubusercontent.com/ipersoft/messenger_bot/master/gettoken.PNG)
 
 Abbiamo completato la configurazione su Facebook.
 
-Adesso dobbiamo configurare il dati del BOT
+Adesso dobbiamo configurare i dati del BOT
