@@ -1,1 +1,2 @@
 1. [Configurazione BOT da Facebook](https://github.com/ipersoft/messenger_bot/wiki/Configurazione-BOT-da-Facebook)
+2. [Configurazione BOT da console](https://github.com/ipersoft/messenger_bot/wiki/Configurazione-BOT-da-console)
