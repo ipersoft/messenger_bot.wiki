@@ -1,0 +1,1 @@
+1. [Configurazione BOT da Facebook](https://github.com/ipersoft/messenger_bot/wiki/Configurazione-BOT-da-Facebook)
