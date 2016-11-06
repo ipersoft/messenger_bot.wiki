@@ -1,1 +1,1 @@
-Welcome to the messenger_bot wiki!
+Guida per la configurazione del BOT messenger per l'invio di news e contenuti periodici
