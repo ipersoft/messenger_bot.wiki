@@ -20,7 +20,7 @@ Percorso BOT https://ipersoft.azurewebsites.net/iperbotfb/webhook.aspx
 
 Se è tutto corretto compare la spunta verde
 
-https://raw.githubusercontent.com/ipersoft/messenger_bot/master/webhook_OK.PNG
+![](https://raw.githubusercontent.com/ipersoft/messenger_bot/master/webhook_OK.PNG)
 
 L'ultima cosa che manca è recuperare il token per gestire la vostra pagina da conservare per il prossimo step.
 
